@@ -1,0 +1,69 @@
+MariaDB [aswar]> SELECT
+    ->     id_transaksi,
+    ->     tanggal_transaksi,
+    ->     jumlah_transaksi
+    -> FROM
+    ->     transaksi
+    -> WHERE
+    ->     tanggal_transaksi BETWEEN '2022-01-05' AND '2022-01-10';
++--------------+-------------------+------------------+
+| id_transaksi | tanggal_transaksi | jumlah_transaksi |
++--------------+-------------------+------------------+
+|            5 | 2022-01-05        |                6 |
+|            6 | 2022-01-06        |                7 |
+|            7 | 2022-01-07        |                8 |
+|            8 | 2022-01-08        |                9 |
+|            9 | 2022-01-09        |               10 |
+|           10 | 2022-01-10        |               11 |
++--------------+-------------------+------------------+
+6 rows in set (0.018 sec)
+
+MariaDB [aswar]> SELECT
+    ->     nama_produk,
+    ->     harga_produk
+    -> FROM
+    ->     produk
+    -> WHERE
+    ->     harga_produk BETWEEN 50000 AND 90000;
++-------------+--------------+
+| nama_produk | harga_produk |
++-------------+--------------+
+| Produk E    |        50000 |
+| Produk F    |        60000 |
+| Produk G    |        70000 |
+| Produk H    |        80000 |
+| Produk I    |        90000 |
++-------------+--------------+
+5 rows in set (0.024 sec)
+
+MariaDB [aswar]> SELECT
+    ->     nama_produk,
+    ->     stok_produk
+    -> FROM
+    ->     produk
+    -> WHERE
+    ->     stok_produk > 50 AND stok_produk < 100;
++-------------+-------------+
+| nama_produk | stok_produk |
++-------------+-------------+
+| Produk F    |          60 |
+| Produk G    |          70 |
+| Produk H    |          80 |
+| Produk I    |          90 |
++-------------+-------------+
+4 rows in set (0.024 sec)
+
+
+MariaDB [aswar]> SELECT
+    ->     nama_produk,
+    ->     harga_produk
+    -> FROM
+    ->     produk
+    -> WHERE
+    ->     harga_produk = 50000;
++-------------+--------------+
+| nama_produk | harga_produk |
++-------------+--------------+
+| Produk E    |        50000 |
++-------------+--------------+
+1 row in set (0.001 sec)
