@@ -1,1 +1,1 @@
-# db_Penjualann.sql
+BASIS DATA
